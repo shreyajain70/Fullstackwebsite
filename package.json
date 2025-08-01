@@ -1,0 +1,18 @@
+{
+  "name": "himalayandevwebsite",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "HimalayanDevWebsite": "cd HimalayanDevWebsite && npm run dev",
+    "BackEnd": "cd BackEnd && npx nodemon MainBackendFile.js",
+  "dev": "concurrently -n \"HimalayanDevWebsite,BackEnd\" -c \"bgBlue,bgYellow\" \"npm run HimalayanDevWebsite\" \"npm run BackEnd\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "concurrently": "^9.2.0"
+  }
+}
